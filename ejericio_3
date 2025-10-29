@@ -1,0 +1,39 @@
+
+let prompt = require('prompt-sync')();
+
+let flagFormatoOk=true;
+
+let a = prompt('Introduzca a:');
+
+a =Number(a);
+
+
+if (Number.isNaN(a)){
+    console.log('Formato incorrecto');
+    flagFormatoOk=false;
+}
+
+let b = prompt('Introduzca b:');
+
+b =Number(b);
+
+if (Number.isNaN(b)){
+    console.log('Formato incorrecto');
+    flagFormatoOk=false;
+
+}
+
+if (flagFormatoOk){
+    if (a>b){
+        console.log('El mayor es ${a}');
+    } else if (a == b){
+        console.log('Son iguales')
+    } else {
+        //a < b
+        console.log('El mayor es ${b}`');
+    }
+
+} else {
+    console.log('formatos incorrectos, no se puede calcular');
+    }
+

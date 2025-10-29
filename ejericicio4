@@ -1,0 +1,31 @@
+let prompt = require('prompt-sync')();
+
+let flagFormatoOk=true;
+
+let a = prompt('Introduzca a:');
+
+a =Number(a);
+
+
+if (Number.isNaN(a)){
+    console.log('Formato incorrecto');
+    flagFormatoOk=false;
+}
+
+let b = prompt('Introduzca b:');
+
+b =Number(b);
+
+if (Number.isNaN(b)){
+    console.log('Formato incorrecto');
+    flagFormatoOk=false;
+
+}
+let c = prompt('Introduzca c:');
+
+c =Number(c);
+
+if (Number.isNaN(c)){
+    console.log('Formato incorrecto');
+    flagFormatoOk=false;
+}

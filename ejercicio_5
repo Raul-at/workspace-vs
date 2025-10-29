@@ -1,0 +1,14 @@
+let prompt = require('prompt-sync')();
+
+let numero = prompt("Introduce un número:");
+
+numero = Number(numero);
+
+if (numero <= 0) {
+  console.log("Error: el número debe ser mayor que 0. El programa se detiene.");
+} else {
+  let cuadrado = numero * numero;
+  let raiz = Math.sqrt(numero);
+
+  console.log("Del número " + numero + ", su potencia es " + cuadrado + " y la raíz es " + raiz);
+}

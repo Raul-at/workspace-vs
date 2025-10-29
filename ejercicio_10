@@ -1,0 +1,39 @@
+let prompt = require('prompt-sync')();
+
+const readline = require("readline");
+
+const rl = readline.createInterface({
+  input: process.stdin,
+  output: process.stdout
+});
+
+rl.question("Introduce el día: ", (diaInput) => {
+  rl.question("Introduce el mes (en número): ", (mesInput) => {
+    rl.question("Introduce el año: ", (añoInput) => {
+      const dia = parseInt(diaInput);
+      const mes = parseInt(mesInput);
+      const año = parseInt(añoInput);
+
+      const meses = [
+        "enero", "febrero", "marzo", "abril", "mayo", "junio",
+        "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"
+      ];
+
+      if (año <= 0) {
+        console.log(" Error: el año debe ser mayor que 0.");
+      } else if (mes < 1  || mes > 12) {
+        console.log(" Error: el mes no es existe.");
+      } else {
+        const diasEnMes = new Date(año, mes, 0).getDate();
+        if (dia < 1  && dia > diasEnMes) {
+          console.log(" Error: el día no existe.");
+        } else {
+          const nombremes = meses[mes - 1];
+          console.log(` ${dia} de ${nombremes} de ${año}`);
+        }
+      }
+
+      rl.close();
+    });
+  })
+})

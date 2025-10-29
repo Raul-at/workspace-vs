@@ -1,0 +1,16 @@
+let prompt = require('prompt-sync')();
+
+function calcularImporteFinal(mes, importe) {
+  mes = mes.toLowerCase();
+  let descuento = 0;
+  if (mes === "octubre") {
+    descuento = 0.15;
+  }
+  const importeFinal = importe * (1 - descuento);
+  return importeFinal;
+}
+
+const mes = "octubre";
+const importe = 250;
+
+console.log(` El Importe final es: $ {calcularImporteFinal(mes, importe).toFixed(2)} `);

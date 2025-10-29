@@ -1,0 +1,15 @@
+let prompt = require('prompt-sync')();
+
+let numNiños = prompt("Introduce el número de niños:");
+let numNiñas = prompt("Introduce el número de niñas:");
+
+numNiños = Number(numNiños);
+numNiñas = Number(numNiñas);
+
+let total = numNiños + numNiñas;
+
+let porcentajeNiños = (numNiños / total) * 100;
+let porcentajeNiñas = (numNiñas / total) * 100;
+
+console.log("Porcentaje de niños: " + porcentajeNiños + "%");
+console.log("Porcentaje de niñas: " + porcentajeNiñas + "%");

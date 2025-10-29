@@ -1,0 +1,28 @@
+
+let prompt = require('prompt-sync')();
+let formatoOk=true;
+let num1 = prompt('Introduzca un numero:');
+num1 =Number(num1);
+
+
+if (Number.isNaN){
+    console.log("Formato incorrecto");
+    formatoOk=false;
+}
+
+
+let num2= prompt('Introduzca otro numero:');
+num2 =Number(num2);
+if (Number.isNaN){
+    console.log("Formato incorrecto");
+    formatoOk=false;
+}
+if  (formatoOk){
+let suma=num1+num2;
+let resta=num1-num2;
+let producto= num1*num2;
+let división= num1/num2;
+console.log('suma='+suma+'resta='+resta);
+} else {
+    console.log("Formato incorrecto");
+}

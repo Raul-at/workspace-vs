@@ -1,0 +1,12 @@
+numero=7
+console.log(typeof(numero));
+
+console.log('resto de numero ' + numero + 'dividido entre 2 =' +numero % 2);
+
+
+if (numero % 2 === 0){
+    console.log("es par");
+}
+else {
+    console.log("es impar");
+}

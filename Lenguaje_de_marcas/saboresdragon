@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">                  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <section>
+        <img sabores del dragon </img>
+        </section>
+        <nav>
+        <ul>
+         <li><a href=""menú</a></li>
+        <li><a href=""tienda</a></li>
+        <li><a href=""acerca de</a>/li>
+            <li><a href=""Contacto</li>
+        </ul>
+        </nav>
+        <img src="<!--foto-->" alt="<!--tamaño foto-->">
+        <img src="<!--foto-->" alt="<!--tamaño foto-->">
+        </header>
+    </header>
+    <main>
+        <section></section>
+        <h1>Sabores del dragon</h1>
+        <h2> un viaje culinario a la tradición oriental</h2>
+        <h4>a href="" menu</h4>
+</section>
+<section>
+    <h1> Algunos de Nuestros platos</h1>
+    <h3>Vive una experiencia gastronómica única y diferente con nuestros platos más vendidos</h3>
+    <section> 
+        <article>
+            <img src="">
+         <p> pollo al limon</p>
+       <p> Arroz frito</p>
+      <p> pollo agridulce </p>
+       <p> rollitos de primavera</p>
+    </article>
+
+</section>
+<section>
+    <h3>fresco</h3>
+    <h3>autentico</h3>
+    <h3>sencillo</h3>
+<p> La tradición oriental al alcance de tu mano</p>
+<p>  </p>
+
+</section>
+<section>
+    <section>
+        <img src="">
+        <p> pedir online </p>
+        <h4> nuestros productos van hacia ti</h4>
+        <--boton"pedir ahora"-->
+
+    </section>
+    <section>
+        <h4>Reserva una mesa ahora</h4>
+    </section>
+</section>
+<footer>
+<section>
+    <p></p>
+    <h2></h2>
+</section>
+<section>
+    <img src="">
+</section>
+<section>
+    <p> </p>
+    <p> </p>
+    <p> </p>
+    <p> </p>
+    <p> </p>
+    <p> </p>
+</section>
+</footer>
+    </main>
+</body>
+</html>

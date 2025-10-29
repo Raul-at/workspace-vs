@@ -1,0 +1,13 @@
+let prompt = require('prompt-sync')();
+
+let tieneBachiller = prompt("tienes bachiller S/N:");
+  if (tieneBachiller == 'si' ) {
+    console.log("Puede acceder al ciclo formativo de grado superior.");
+  } else if (tieneBachiller=='no') {
+    let superaPruebaAcceso = prompt("tienes prueba acceso S/N:");
+  } else if (superaPruebaAcceso == 'si') {
+    console.log("Puede acceder al ciclo formativo de grado superior por prueba de acceso.");
+        let superaPruebaAcceso = prompt("tienes prueba acceso S/N:");
+  } else if (superaPruebaAcceso== 'no') {
+    console.log("No puede acceder al ciclo formativo de grado superior.");
+  }
